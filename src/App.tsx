@@ -25,7 +25,7 @@ export function App() {
         <Contact />
       </main>
       <footer className="wrap">
-        <span>© {new Date().getFullYear()} Salah Zirari · Lyon</span>
+        <span>© {new Date().getFullYear()} Salah Zirari · France</span>
         <a href={SOURCE} target="_blank" rel="noopener">{t(footer.source)}</a>
       </footer>
     </>

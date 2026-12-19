@@ -6,7 +6,7 @@ import { prefersReducedMotion, trackPointer } from '../motion';
 const STEP = 850;
 const { stages } = pipeline;
 
-/** Runs once on load, then stays finished until replayed. */
+/** Runs once on load, then stays finished. */
 export function Pipeline() {
   const { t } = useLang();
   const [current, setCurrent] = useState(() => (prefersReducedMotion() ? stages.length : 0));
@@ -37,9 +37,6 @@ export function Pipeline() {
           </li>
         ))}
       </ol>
-      <button className="replay" type="button" disabled={!done} onClick={() => setCurrent(0)}>
-        {t(pipeline.replay)}
-      </button>
     </div>
   );
 }

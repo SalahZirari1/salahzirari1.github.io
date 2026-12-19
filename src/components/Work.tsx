@@ -2,6 +2,7 @@ import { featured, nav, otherWork } from '../content';
 import { useLang } from '../lang';
 import { reveal, trackPointer } from '../motion';
 import { CountUp } from './CountUp';
+import { Market } from './Market';
 import { Section, Tags } from './Section';
 
 export function Work() {
@@ -14,6 +15,9 @@ export function Work() {
           <p className="meta">{t(featured.meta)}</p>
           <h2>{t(featured.title)}</h2>
           <p className="lede">{t(featured.lede)}</p>
+        </div>
+        <div {...reveal()}>
+          <Market />
         </div>
         <dl className="case-stats" {...reveal()}>
           {featured.stats.map((s) => (

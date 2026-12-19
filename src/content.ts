@@ -16,7 +16,7 @@ export const nav = {
 } satisfies Record<string, Text>;
 
 export const hero = {
-  status: { fr: 'Lyon · Ouvert aux opportunités', en: 'Lyon · Open to opportunities' },
+  status: { fr: 'France · Ouvert aux opportunités', en: 'France · Open to opportunities' },
   role: { fr: 'Ingénieur Full Stack & DevOps', en: 'Full-Stack & DevOps Engineer' },
   pitch: {
     fr: 'Je construis des applications, je les mets en production et je les y maintiens.',
@@ -30,7 +30,6 @@ export const pipeline = {
   title: { fr: 'Du commit à la prod', en: 'Commit to production' },
   live: { fr: 'En ligne', en: 'Live' },
   running: { fr: 'En cours', en: 'Running' },
-  replay: { fr: 'Relancer', en: 'Run again' },
   stages: [
     { fr: 'Code', en: 'Code' },
     { fr: 'Build', en: 'Build' },
@@ -104,21 +103,30 @@ export const featured = {
   tags: ['.NET', 'Azure', 'SQL', 'RabbitMQ', 'Linux', 'ELK'],
 };
 
+export const market = {
+  sources: ['RTE', 'ENTSO-E', 'EPEX', 'JAO', 'OTE', 'CEPS'],
+  caption: { fr: 'Simulation · prix en €/MWh', en: 'Simulation · price in €/MWh' },
+  label: {
+    fr: 'Simulation : les données de six sources arrivent et font évoluer un cours de l’énergie en direct.',
+    en: 'Simulation: data from six sources arrives and moves a live energy price.',
+  },
+};
+
 export const otherWork: { meta: Text; title: Text; body: Text; tags: string[] }[] = [
   {
     meta: { fr: 'Reecho Consulting, Londres · 2022\u00a0–\u2060\u00a02023', en: 'Reecho Consulting, London · 2022\u00a0–\u2060\u00a02023' },
-    title: { fr: 'Gestion de portage salarial', en: 'Umbrella company platform' },
+    title: { fr: 'Ingénierie logicielle', en: 'Software engineering' },
     body: {
-      fr: 'Consultants, missions et finances dans une seule application.',
-      en: 'Consultants, assignments and finances in one application.',
+      fr: 'Applications web livrées en production, de l’API à l’interface.',
+      en: 'Web applications shipped to production, from API to interface.',
     },
     tags: ['React', 'ASP.NET Core', 'SQL Server'],
   },
   {
     meta: same('Freelance · 2023\u00a0–\u2060\u00a02025'),
-    title: { fr: 'Backends sur mesure', en: 'Custom backends' },
-    body: { fr: 'APIs et services, du besoin à la livraison.', en: 'APIs and services, from brief to delivery.' },
-    tags: ['.NET', 'REST', 'SQL'],
+    title: { fr: 'Applications de bout en bout', en: 'End-to-end applications' },
+    body: { fr: 'Interface, API et données, du besoin à la livraison.', en: 'Interface, API and data, from brief to delivery.' },
+    tags: ['React', '.NET', 'SQL'],
   },
 ];
 
@@ -142,7 +150,7 @@ export const timeline: { years: string; kind: Text; title: Text; place: Text }[]
   {
     years: '2022 – 2023',
     kind: job,
-    title: { fr: 'Développeur Full Stack', en: 'Full-Stack Developer' },
+    title: { fr: 'Ingénieur logiciel', en: 'Software Engineer' },
     place: { fr: 'Reecho Consulting, Londres', en: 'Reecho Consulting, London' },
   },
   {

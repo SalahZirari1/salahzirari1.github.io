@@ -1,6 +1,6 @@
 # Salah Zirari
 
-Personal portfolio: full-stack tech lead, .NET & Azure, Lyon.
+Personal portfolio: full-stack tech lead, .NET & Azure, France.
 Live at https://salahzirari1.github.io
 
 Built with React, TypeScript and Vite. French and English.
