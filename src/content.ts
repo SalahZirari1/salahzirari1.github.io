@@ -41,7 +41,7 @@ export const pipeline = {
 
 export const figures: { value: string; label: Text }[] = [
   { value: '4+', label: { fr: "ans d'expérience", en: 'years of experience' } },
-  { value: '2', label: { fr: 'ans comme tech lead', en: 'years as tech lead' } },
+  { value: '3', label: { fr: 'ans comme tech lead', en: 'years as tech lead' } },
   { value: '18', label: { fr: 'pipelines CI/CD', en: 'CI/CD pipelines' } },
   { value: '1200+', label: { fr: 'commits sur XPower', en: 'commits on XPower' } },
 ];
