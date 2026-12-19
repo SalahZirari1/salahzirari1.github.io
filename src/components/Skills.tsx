@@ -1,5 +1,7 @@
+import type { CSSProperties } from 'react';
 import { languages, nav, skills } from '../content';
 import { useLang } from '../lang';
+import { reveal } from '../motion';
 import { Section } from './Section';
 
 export function Skills() {
@@ -8,18 +10,18 @@ export function Skills() {
   return (
     <Section id="skills" label={t(nav.skills)}>
       <div className="skills">
-        {skills.map((group) => (
-          <div key={group.title.en}>
+        {skills.map((group, g) => (
+          <div key={group.title.en} {...reveal(g % 3)}>
             <h3>{t(group.title)}</h3>
             <ul>
-              {group.items.map((item) => (
-                <li key={item.en}>{t(item)}</li>
+              {group.items.map((item, n) => (
+                <li key={item} style={{ '--n': n } as CSSProperties}>{item}</li>
               ))}
             </ul>
           </div>
         ))}
       </div>
-      <div className="langs">
+      <div className="langs" {...reveal()}>
         {languages.map((l) => (
           <div key={l.name.en}>
             <strong>{t(l.name)}</strong>

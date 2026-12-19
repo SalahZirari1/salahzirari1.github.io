@@ -1,4 +1,3 @@
-import { Approach } from './components/Approach';
 import { Contact } from './components/Contact';
 import { Expertise } from './components/Expertise';
 import { Header } from './components/Header';
@@ -8,9 +7,11 @@ import { Timeline } from './components/Timeline';
 import { Work } from './components/Work';
 import { SOURCE, footer } from './content';
 import { useLang } from './lang';
+import { useReveal } from './motion';
 
 export function App() {
   const { t } = useLang();
+  useReveal();
 
   return (
     <>
@@ -19,7 +20,6 @@ export function App() {
         <Hero />
         <Expertise />
         <Work />
-        <Approach />
         <Timeline />
         <Skills />
         <Contact />

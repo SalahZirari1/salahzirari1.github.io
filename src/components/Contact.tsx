@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { EMAIL, LINKEDIN, contact, nav } from '../content';
 import { useLang } from '../lang';
+import { reveal } from '../motion';
 import { CopyIcon } from './Icons';
 import { Section } from './Section';
 
@@ -32,9 +33,8 @@ export function Contact() {
 
   return (
     <Section id="contact" label={t(nav.contact)} className="contact">
-      <h2>{t(contact.title)}</h2>
-      <p className="pitch" style={{ marginBottom: 0 }}>{t(contact.body)}</p>
-      <div className="mail-row">
+      <h2 {...reveal()}>{t(contact.title)}</h2>
+      <div className="mail-row" {...reveal(1)}>
         <span className="mail" ref={mailRef}>{EMAIL}</span>
         <button className="btn" type="button" id="copy-mail" onClick={copy}>
           <CopyIcon />

@@ -1,5 +1,7 @@
 import { createContext, useContext, useEffect, useState, type ReactNode } from 'react';
+import { flushSync } from 'react-dom';
 import type { Lang, Text } from './content';
+import { prefersReducedMotion } from './motion';
 
 type LangState = { lang: Lang; setLang: (l: Lang) => void; t: (s: Text) => string };
 
@@ -14,7 +16,12 @@ function initialLang(): Lang {
 }
 
 export function LangProvider({ children }: { children: ReactNode }) {
-  const [lang, setLang] = useState<Lang>(initialLang);
+  const [lang, applyLang] = useState<Lang>(initialLang);
+
+  const setLang = (next: Lang) => {
+    if (!document.startViewTransition || prefersReducedMotion()) return applyLang(next);
+    document.startViewTransition(() => flushSync(() => applyLang(next)));
+  };
 
   useEffect(() => {
     document.documentElement.lang = lang;
