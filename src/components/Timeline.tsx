@@ -14,7 +14,7 @@ export function Timeline() {
       <ol className="timeline" reversed ref={ref}>
         {timeline.map((item) => (
           <li key={item.title.en} {...reveal()}>
-            <time>{item.years}</time>
+            <time>{t(item.years)}</time>
             <div>
               <span className="kind">{t(item.kind)}</span>
               <h3>{t(item.title)}</h3>

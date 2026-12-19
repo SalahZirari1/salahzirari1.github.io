@@ -62,11 +62,14 @@ export const expertise: { title: Text; body: Text }[] = [
 ];
 
 export const featured = {
-  meta: same('XPower · Illumi Markets, Paris · 2023\u00a0–\u2060\u00a02026'),
+  meta: {
+    fr: 'XPower · Illumi Markets, Paris · depuis\u00a02023',
+    en: 'XPower · Illumi Markets, Paris · since\u00a02023',
+  },
   title: { fr: "Les données de l'énergie européenne, en temps réel", en: 'European energy data, in real time' },
   lede: {
-    fr: '20 opérateurs et bourses réunis sur une seule plateforme. J’en ai été le référent technique.',
-    en: '20 operators and exchanges on a single platform. I was its technical lead.',
+    fr: '20 opérateurs et bourses réunis sur une seule plateforme. J’en suis le référent technique.',
+    en: '20 operators and exchanges on a single platform. I’m its technical lead.',
   },
   stats: [
     { value: '20', label: { fr: 'sources intégrées', en: 'sources integrated' } },
@@ -97,7 +100,7 @@ export const featured = {
     },
     {
       title: { fr: 'Équipe', en: 'Team' },
-      body: { fr: '4 développeurs encadrés.', en: 'Led 4 developers.' },
+      body: { fr: '4 développeurs encadrés.', en: 'Leading 4 developers.' },
     },
   ],
   tags: ['.NET', 'Azure', 'SQL', 'RabbitMQ', 'Linux', 'ELK'],
@@ -133,28 +136,22 @@ export const otherWork: { meta: Text; title: Text; body: Text; tags: string[] }[
 const education: Text = { fr: 'Formation', en: 'Education' };
 const job: Text = { fr: 'Expérience', en: 'Work' };
 
-export const timeline: { years: string; kind: Text; title: Text; place: Text }[] = [
+export const timeline: { years: Text; kind: Text; title: Text; place: Text }[] = [
+  { years: { fr: '2023 – auj.', en: '2023 – now' }, kind: job, title: same('Technical Lead'), place: same('Illumi Markets, Paris') },
   {
-    years: '2026 – 2028',
-    kind: education,
-    title: { fr: 'Mastère Expert en Informatique', en: "Master's in IT and Information Systems" },
-    place: same('EPSI, Lyon'),
-  },
-  { years: '2023 – 2026', kind: job, title: same('Technical Lead'), place: same('Illumi Markets, Paris') },
-  {
-    years: '2023 – 2025',
+    years: same('2023 – 2025'),
     kind: job,
     title: { fr: 'Développeur freelance', en: 'Freelance Developer' },
     place: { fr: 'Clients externes', en: 'External clients' },
   },
   {
-    years: '2022 – 2023',
+    years: same('2022 – 2023'),
     kind: job,
     title: { fr: 'Ingénieur logiciel', en: 'Software Engineer' },
     place: { fr: 'Reecho Consulting, Londres', en: 'Reecho Consulting, London' },
   },
   {
-    years: '2022 – 2023',
+    years: same('2022 – 2023'),
     kind: education,
     title: { fr: 'Bachelor Génie Logiciel', en: "Bachelor's in Software Engineering" },
     place: same('ESRMI, Rabat'),
